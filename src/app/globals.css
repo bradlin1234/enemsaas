@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;900&display=swap');
+
+:root {
+  --bg-color: #0a0d1a;
+  --bg-secondary: #111827;
+  --text-main: #c8cfe0;
+  --text-light: #ffffff;
+  --accent-color: #4f9eff;        /* azul royal — educação, confiança */
+  --accent-dark: #2563eb;         /* azul escuro vibrante */
+  --accent-glow: rgba(79, 158, 255, 0.18);
+
+  --glass-bg: rgba(17, 24, 39, 0.55);
+  --glass-border: rgba(79, 158, 255, 0.18);
+
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+  background-image:
+    radial-gradient(circle at 15% 50%, rgba(37, 99, 235, 0.1), transparent 30%),
+    radial-gradient(circle at 85% 20%, rgba(79, 158, 255, 0.08), transparent 30%);
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--text-light);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.text-center { text-align: center; }
+.text-accent { color: var(--accent-color); }
+
+.glass-panel {
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.glass-panel:hover {
+  transform: translateY(-5px);
+  border-color: rgba(79, 158, 255, 0.35);
+  box-shadow: 0 12px 40px 0 rgba(79, 158, 255, 0.12);
+}
+
+.btn-primary {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--accent-color) 0%, var(--accent-dark) 100%);
+  color: #fff !important;
+  font-weight: 700;
+  font-family: var(--font-heading);
+  padding: 1rem 2.5rem;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 20px rgba(37, 99, 235, 0.4);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.6);
+}
+
+/* Header */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 1rem 0;
+  background: rgba(10, 13, 26, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--glass-border);
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.site-nav a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-main);
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover {
+  color: var(--text-light);
+}
+
+.nav-cta {
+  padding: 0.6rem 1.5rem !important;
+  font-size: 0.85rem !important;
+}
+
+/* Esconder header global nas páginas internas */
+body:has(.dashboard-root) .site-header,
+body:has(.redacao-container) .site-header,
+body:has(.simulado-page) .site-header {
+  display: none;
+}
+
+/* Padding top para compensar header fixo na landing */
+.hero {
+  padding-top: 8rem;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 900;
+  font-family: var(--font-heading);
+  letter-spacing: -1px;
+  color: var(--text-light);
+}
+
+/* Hero Section */
+.hero {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 4rem 0;
+  position: relative;
+}
+
+.hero h1 {
+  font-size: 4.5rem;
+  margin-bottom: 1.5rem;
+  background: -webkit-linear-gradient(45deg, #ffffff, var(--accent-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  margin-bottom: 3rem;
+  color: var(--text-main);
+  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 0.2s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.hero .cta-wrapper {
+  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 0.4s;
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Features */
+.features {
+  padding: 6rem 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.feature-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--accent-color);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  display: inline-block;
+  background: var(--glass-bg);
+  padding: 1rem;
+  border-radius: 12px;
+  color: var(--accent-color);
+}
+
+/* Pricing */
+.pricing {
+  padding: 6rem 0;
+  text-align: center;
+}
+
+.pricing-card {
+  max-width: 400px;
+  margin: 3rem auto 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.pricing-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-color), var(--accent-dark));
+}
+
+.price {
+  font-size: 4rem;
+  font-weight: 900;
+  color: var(--text-light);
+  margin: 1.5rem 0;
+  font-family: var(--font-heading);
+}
+
+.price span {
+  font-size: 1.2rem;
+  color: var(--text-main);
+  font-weight: 400;
+}
+
+.pricing-features {
+  list-style: none;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.pricing-features li {
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pricing-features li::before {
+  content: '✓';
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* Animations */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 3rem;
+  }
+  .hero p {
+    font-size: 1.1rem;
+  }
+}
+
+/* ===== EXTENSÕES GLOBAIS — AprovaENEM ===== */
+
+/* Animação de entrada extra (usada em auth pages) */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-15px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll suave para âncoras da landing */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Seleção de texto com cor accent */
+::selection {
+  background: rgba(102, 252, 241, 0.2);
+  color: var(--text-light);
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--accent-dark);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-color);
+}
+
+/* Avatar com foto real nos depoimentos */
+.depoimento-avatar-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid var(--accent-color);
+  flex-shrink: 0;
+}
+
+.avatar-photo {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.avatar-letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+  font-weight: 700;
+  background: var(--bg-secondary);
+  color: var(--accent-color);
+}
+
+/* Badge dos steps */
+.step-num-badge {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--accent-color);
+  background: rgba(79, 158, 255, 0.1);
+  border: 1px solid rgba(79, 158, 255, 0.25);
+  border-radius: 50px;
+  padding: 0.2rem 0.8rem;
+  display: inline-block;
+  margin-bottom: 0.8rem;
+  letter-spacing: 1px;
+}
+
+/* Body padding para compensar header fixo nas páginas landing */
+body > :not(header) {
+  /* O padding-top é aplicado individualmente em cada section
+     para não afetar as páginas de auth que não têm header */
+}
+
+/* Utilitários extras */
+.text-muted {
+  color: var(--text-main);
+}
+
+.fw-bold {
+  font-weight: 700;
+}
+
+/* Responsividade da navegação */
+@media (max-width: 768px) {
+  .site-nav a:not(.btn-primary):not([href="/login"]) {
+    display: none;
+  }
+
+  .site-nav {
+    gap: 1rem;
+  }
+
+  .nav-cta {
+    padding: 0.5rem 1rem !important;
+    font-size: 0.8rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .site-nav a:not(.btn-primary) {
+    display: none;
+  }
+}
+

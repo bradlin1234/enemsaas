@@ -1,0 +1,312 @@
+/* ============================================================
+   login.css — Estilos da tela de Login do AprovaENEM
+   Compartilha base do design system (globals.css)
+   ============================================================ */
+
+/* ===== CONTAINER DE AUTENTICAÇÃO (compartilhado com cadastro) ===== */
+
+/* Página cheia — fundo escuro igual à landing */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 2rem 1rem;
+}
+
+/* Glows de fundo decorativos */
+.auth-bg-glow {
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.auth-bg-glow--1 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(102, 252, 241, 0.07) 0%, transparent 70%);
+  top: -100px;
+  left: -100px;
+  animation: float-glow 8s ease-in-out infinite;
+}
+
+.auth-bg-glow--2 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(69, 162, 158, 0.07) 0%, transparent 70%);
+  bottom: -80px;
+  right: -80px;
+  animation: float-glow 10s ease-in-out infinite reverse;
+}
+
+@keyframes float-glow {
+  0%, 100% { transform: translate(0, 0); }
+  33% { transform: translate(30px, -20px); }
+  66% { transform: translate(-20px, 30px); }
+}
+
+/* Wrapper central */
+.auth-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  animation: fadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Logo no topo da tela de auth */
+.auth-logo {
+  font-family: var(--font-heading);
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: var(--text-light);
+  letter-spacing: -1px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.auth-logo:hover {
+  opacity: 0.85;
+}
+
+/* Card principal glassmorphism */
+.auth-card {
+  width: 100%;
+  padding: 2.5rem;
+  /* Override do hover do glass-panel para não mover o card inteiro */
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: none;
+  border-color: rgba(102, 252, 241, 0.25);
+  box-shadow: 0 16px 48px rgba(102, 252, 241, 0.08);
+}
+
+/* ===== CABEÇALHO DO CARD ===== */
+.auth-header {
+  margin-bottom: 1.8rem;
+  text-align: center;
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--text-light);
+  margin-bottom: 0.5rem;
+}
+
+.auth-subtitle {
+  font-size: 0.92rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* ===== ALERTAS ===== */
+.auth-alert {
+  border-radius: 10px;
+  padding: 0.8rem 1rem;
+  font-size: 0.88rem;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.auth-alert--error {
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #fca5a5;
+}
+
+.auth-alert--success {
+  background: rgba(102, 252, 241, 0.08);
+  border: 1px solid rgba(102, 252, 241, 0.2);
+  color: var(--accent-color);
+}
+
+/* ===== FORMULÁRIO ===== */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-light);
+  letter-spacing: 0.2px;
+}
+
+/* Input estilizado */
+.form-input {
+  background: rgba(11, 12, 16, 0.6);
+  border: 1px solid rgba(197, 198, 199, 0.12);
+  border-radius: 10px;
+  padding: 0.85rem 1rem;
+  color: var(--text-light);
+  font-size: 0.95rem;
+  font-family: var(--font-body);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  width: 100%;
+}
+
+.form-input::placeholder {
+  color: rgba(197, 198, 199, 0.35);
+}
+
+.form-input:focus {
+  border-color: var(--accent-color);
+  box-shadow: 0 0 0 3px rgba(102, 252, 241, 0.12);
+  background: rgba(11, 12, 16, 0.8);
+}
+
+.form-input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Estados de validação */
+.form-input--error {
+  border-color: rgba(239, 68, 68, 0.5) !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.1) !important;
+}
+
+.form-input--success {
+  border-color: rgba(102, 252, 241, 0.4) !important;
+  box-shadow: 0 0 0 3px rgba(102, 252, 241, 0.08) !important;
+}
+
+/* Link "esqueci senha" */
+.forgot-link {
+  background: none;
+  border: none;
+  color: var(--accent-color);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: none;
+  transition: opacity 0.2s;
+  font-family: var(--font-body);
+}
+
+.forgot-link:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+.forgot-link:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ===== BOTÃO DE SUBMIT ===== */
+.auth-submit {
+  width: 100%;
+  padding: 1rem !important;
+  font-size: 1rem !important;
+  margin-top: 0.5rem;
+  position: relative;
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Animação de loading pontinhos */
+.loading-dots span {
+  animation: blink 1.2s infinite;
+  opacity: 0;
+}
+
+.loading-dots span:nth-child(1) { animation-delay: 0s; }
+.loading-dots span:nth-child(2) { animation-delay: 0.2s; }
+.loading-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes blink {
+  0%, 100% { opacity: 0; }
+  50% { opacity: 1; }
+}
+
+/* ===== DIVISOR ===== */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0 1rem;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: rgba(197, 198, 199, 0.1);
+}
+
+.auth-divider span {
+  font-size: 0.8rem;
+  color: rgba(197, 198, 199, 0.4);
+  white-space: nowrap;
+}
+
+/* ===== LINK SWITCH (entre login e cadastro) ===== */
+.auth-switch {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-main);
+}
+
+.auth-switch-link {
+  color: var(--accent-color);
+  font-weight: 700;
+  transition: opacity 0.2s;
+  text-decoration: none;
+}
+
+.auth-switch-link:hover {
+  opacity: 0.75;
+  text-decoration: underline;
+}
+
+/* ===== RODAPÉ DA PÁGINA AUTH ===== */
+.auth-footer-text {
+  font-size: 0.78rem;
+  color: rgba(197, 198, 199, 0.4);
+  text-align: center;
+}
+
+/* ===== RESPONSIVO ===== */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 1.8rem 1.5rem;
+  }
+
+  .auth-title {
+    font-size: 1.5rem;
+  }
+}

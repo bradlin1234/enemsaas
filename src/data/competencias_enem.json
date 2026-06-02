@@ -1,0 +1,314 @@
+{
+  "competencias": [
+    {
+      "id": "C1",
+      "nome": "Competência 1",
+      "titulo": "Domínio da modalidade escrita formal da Língua Portuguesa",
+      "descricao_oficial": "Demonstrar domínio da modalidade escrita formal da Língua Portuguesa.",
+      "peso": 200,
+      "descricao_detalhada": "Avalia o domínio das convenções da língua escrita formal: ortografia, acentuação, pontuação, concordância verbal e nominal, regência verbal e nominal, uso de crase, colocação pronominal, estruturação sintática das frases e escolha de registro linguístico adequado (formal).",
+      "niveis_pontuacao": {
+        "200": "Excelente domínio da norma culta escrita formal, com eventuais desvios aceitos como excepcionalidade.",
+        "160": "Bom domínio da modalidade escrita formal, com poucos desvios.",
+        "120": "Domínio mediano da modalidade escrita formal, com alguns desvios.",
+        "80": "Domínio insuficiente da modalidade escrita formal, com muitos desvios.",
+        "40": "Domínio precário da modalidade escrita formal, com desvios muito frequentes.",
+        "0": "Desconhecimento da modalidade escrita formal da língua portuguesa."
+      },
+      "o_que_fazer": [
+        "Escrever sem erros ortográficos — revisar palavras com dígrafo, encontro consonantal, letras homófonas (ex: 'sessão' vs. 'seção')",
+        "Manter concordância verbal (sujeito-verbo) e nominal (substantivo-adjetivo) correta em toda a redação",
+        "Usar regência verbal correta (ex: 'aspirar a', 'obedecer a', 'preferir X a Y')",
+        "Usar a crase corretamente antes de substantivos femininos quando houver preposição 'a' + artigo 'a'",
+        "Pontuar corretamente: vírgulas em aposto, em adjuntos adverbiais deslocados, em orações adjetivas explicativas",
+        "Manter registro formal do início ao fim: sem gírias, sem linguagem coloquial, sem contrações informais ('tá', 'pra', 'né')",
+        "Usar vocabulário variado e preciso, evitando repetições excessivas de palavras",
+        "Estruturar as frases com clareza sintática, evitando ambiguidades",
+        "Usar maiúsculas corretamente: início de frase, nomes próprios, siglas",
+        "Escrever por extenso números que iniciam frases"
+      ],
+      "o_que_evitar": [
+        "Erros ortográficos recorrentes (ex: 'carater', 'beneficência', 'excessão')",
+        "Concordância errada: 'fazem dois anos', 'a maioria votaram', 'houveram problemas'",
+        "Uso indevido de crase: 'à partir de', 'ir à Roma', 'à respeito'",
+        "Pontuação incorreta: vírgula entre sujeito e verbo, ausência de vírgula em aposto",
+        "Linguagem coloquial: 'aí', 'daí', 'né', 'tipo assim', 'a gente' (em vez de 'nós')",
+        "Repetição excessiva da mesma palavra ou estrutura",
+        "Frases muito longas e confusas que comprometem a clareza",
+        "Uso de primeira pessoa do singular como recurso argumentativo ('eu acho', 'na minha opinião')",
+        "Abreviações e símbolos informais: '&', '@', '#'",
+        "Parágrafos sem recuo ou sem demarcação clara"
+      ],
+      "exemplos_erros_comuns": [
+        { "errado": "Há varios fatores que contribuem para esse cenário.", "correto": "Há vários fatores que contribuem para esse cenário.", "tipo": "Ortografia/Acentuação" },
+        { "errado": "A maioria dos brasileiros não tem acesso a esses serviços, o que dificulam...", "correto": "A maioria dos brasileiros não tem acesso a esses serviços, o que dificulta...", "tipo": "Concordância verbal" },
+        { "errado": "A partir do que foi exposto, conclui-se que...", "correto": "A partir do que foi exposto, conclui-se que... (crase incorreta: 'a partir' é locução adverbial, não há crase)", "tipo": "Uso de crase" },
+        { "errado": "Portanto, o governo deve tomar medidas pra resolver o problema.", "correto": "Portanto, o governo deve tomar medidas para resolver o problema.", "tipo": "Registro formal" }
+      ]
+    },
+    {
+      "id": "C2",
+      "nome": "Competência 2",
+      "titulo": "Compreensão da proposta e aplicação de repertório sociocultural",
+      "descricao_oficial": "Compreender a proposta de redação e aplicar conceitos das várias áreas de conhecimento para desenvolver o tema, dentro dos limites estruturais do texto dissertativo-argumentativo.",
+      "peso": 200,
+      "descricao_detalhada": "Avalia se o candidato compreendeu o tema proposto (sem tangenciar ou fugir), se desenvolveu o texto dentro da estrutura dissertativo-argumentativa e se utilizou um repertório sociocultural pertinente e produtivo (citações, dados, obras, fatos históricos, conceitos científicos ou filosóficos) para fundamentar seus argumentos.",
+      "niveis_pontuacao": {
+        "200": "Tema completamente compreendido. Estrutura dissertativo-argumentativa perfeita. Repertório sociocultural altamente pertinente e produtivo.",
+        "160": "Tema compreendido. Boa estrutura dissertativo-argumentativa. Repertório pertinente e produtivo.",
+        "120": "Tema compreendido com pequenos desvios. Estrutura regular. Repertório adequado mas pouco produtivo.",
+        "80": "Tangenciamento do tema ou estrutura incompleta. Repertório pouco pertinente.",
+        "40": "Tangenciamento grave ou estrutura muito fragmentada. Repertório inadequado.",
+        "0": "Fuga total ao tema ou texto não dissertativo-argumentativo."
+      },
+      "o_que_fazer": [
+        "Ler atentamente a proposta e os textos motivadores antes de começar",
+        "Identificar a palavra-chave do tema e garantir que TODOS os parágrafos falem sobre ela",
+        "Usar pelo menos 1-2 referências de repertório sociocultural por parágrafo de desenvolvimento",
+        "Explicar o repertório utilizado: não apenas citar, mas mostrar como ele sustenta o argumento",
+        "Diversificar as fontes de repertório: literatura, filosofia, história, ciências, legislação, dados estatísticos",
+        "Usar dados de fontes confiáveis: IBGE, IPEA, OMS, ONU, Ipea, Banco Mundial",
+        "Citar obras, autores e conceitos com precisão (nome correto do autor, título da obra)",
+        "Manter a estrutura dissertativo-argumentativa: introdução com tese, desenvolvimento com argumentos, conclusão com proposta",
+        "A introdução deve apresentar o problema e a tese (posicionamento do autor)",
+        "Cada parágrafo de desenvolvimento deve ter: argumento + desenvolvimento + exemplo/dado"
+      ],
+      "o_que_evitar": [
+        "Fugir do tema proposto ou tangenciá-lo (tratar de assunto diferente do pedido)",
+        "Usar repertório apenas como enfeite, sem conectar ao argumento",
+        "Inventar citações ou atribuir frases falsas a autores",
+        "Usar referências vagas: 'cientistas dizem que...', 'estudos mostram que...' sem especificar quem",
+        "Escrever em forma de carta, narrativa ou outros gêneros que não sejam dissertativo-argumentativo",
+        "Usar apenas os textos motivadores como argumento, sem acrescentar conhecimento próprio",
+        "Tratar do tema de forma superficial ou genérica, sem aprofundamento",
+        "Contradizer-se ao longo do texto (tese x argumento inconsistente)",
+        "Repertório anacrônico ou desatualizado sem justificativa",
+        "Citar mais de uma obra do mesmo autor como se fossem fontes diversas"
+      ],
+      "exemplos_repertorio_por_area": {
+        "filosofia": ["Platão (República, alegoria da caverna)", "Aristóteles (ética, política)", "Immanuel Kant (imperativo categórico, dignidade humana)", "John Rawls (teoria da justiça, véu da ignorância)", "Michel Foucault (poder, discurso, biopolítica)", "Hannah Arendt (banalidade do mal, espaço público)", "Simone de Beauvoir (feminismo, segundo sexo)", "Byung-Chul Han (sociedade do cansaço, transparência)", "Zygmunt Bauman (modernidade líquida, amor líquido)"],
+        "sociologia": ["Émile Durkheim (anomia, solidariedade social)", "Max Weber (ética protestante, racionalização)", "Pierre Bourdieu (capital cultural, habitus, campo)", "Karl Marx (alienação, mais-valia, luta de classes)", "Jessé Souza (subcidadania, ralé)", "Heleieth Saffioti (patriarcado, violência de gênero)", "Ricardo Antunes (sociologia do trabalho)", "Silvio Almeida (racismo estrutural)"],
+        "literatura_brasileira": ["Machado de Assis (O Alienista, Memórias Póstumas de Brás Cubas)", "Graciliano Ramos (Vidas Secas, São Bernardo)", "Guimarães Rosa (Grande Sertão: Veredas)", "Carolina Maria de Jesus (Quarto de Despejo)", "Clarice Lispector (A Hora da Estrela)", "Jorge Amado (Gabriela, Cravo e Canela)", "Euclides da Cunha (Os Sertões)"],
+        "historia": ["Abolição da escravatura (1888) e ausência de reparação", "Proclamação da República e exclusão popular", "Era Vargas e trabalhismo", "Ditadura Militar (1964-1985) e violações de DH", "Constituição de 1988 como Constituição Cidadã"],
+        "ciencias_e_tecnologia": ["Dados do IBGE (demografia, trabalho, educação)", "Dados do IPEA (desigualdade, políticas públicas)", "OMS (saúde global)", "INPE (meio ambiente, desmatamento)", "Relatórios do IPCC (mudanças climáticas)"],
+        "legislacao": ["Constituição Federal de 1988 (artigos específicos)", "Lei Maria da Penha (11.340/2006)", "Estatuto da Criança e do Adolescente (ECA)", "Lei de Cotas (12.711/2012)", "LGPD (13.709/2018)", "Lei de Libras (10.436/2002)"]
+      }
+    },
+    {
+      "id": "C3",
+      "nome": "Competência 3",
+      "titulo": "Seleção, relação, organização e interpretação de informações e argumentos",
+      "descricao_oficial": "Selecionar, relacionar, organizar e interpretar informações, fatos, opiniões e argumentos em defesa de um ponto de vista.",
+      "peso": 200,
+      "descricao_detalhada": "Avalia a capacidade argumentativa do candidato: se o texto apresenta um ponto de vista claro (tese), se os argumentos sustentam essa tese com lógica, se as informações são relacionadas de forma coerente e se o texto demonstra autoria intelectual (capacidade crítica, não apenas reprodução de fatos).",
+      "niveis_pontuacao": {
+        "200": "Texto com autoria clara. Argumentação consistente, com relações lógicas perfeitas entre informações. Defesa do ponto de vista com profundidade e originalidade.",
+        "160": "Boa argumentação com ponto de vista bem definido. Relações lógicas adequadas.",
+        "120": "Argumentação regular. Ponto de vista presente mas pouco sustentado. Algumas relações lógicas imprecisas.",
+        "80": "Argumentação fraca. Ponto de vista vago. Informações pouco relacionadas.",
+        "40": "Argumentação precária. Paráfrase dos textos motivadores. Sem ponto de vista claro.",
+        "0": "Ausência de argumentação. Texto sem lógica discernível."
+      },
+      "o_que_fazer": [
+        "Definir uma tese clara na introdução: qual é o seu posicionamento sobre o tema?",
+        "Organizar os argumentos de forma hierárquica: do mais óbvio ao mais original, ou do mais geral ao mais específico",
+        "Apresentar causas E consequências do problema — não apenas descrever, mas analisar",
+        "Mostrar relações de causa-efeito, comparação, concessão e contraste entre as informações",
+        "Usar dados e fatos para sustentar, não para substituir, os argumentos",
+        "Demonstrar autoria: interpretar os dados, não apenas citá-los",
+        "Cada parágrafo deve defender apenas UMA ideia central (unidade temática)",
+        "Os parágrafos de desenvolvimento devem progredir em relação à tese (não repetir o mesmo ponto)",
+        "Incluir elementos de refutação quando pertinente (reconhecer o outro lado e rebater)",
+        "Encerrar com síntese que retoma a tese de forma diferente"
+      ],
+      "o_que_evitar": [
+        "Apresentar argumentos contraditórios ao longo do texto",
+        "Apenas descrever o problema sem analisá-lo (texto descritivo, não argumentativo)",
+        "Usar argumentos de autoridade sem explicação ('fulano disse que...' sem desenvolver)",
+        "Repetir o mesmo argumento em parágrafos diferentes com palavras diferentes",
+        "Apresentar tese vaga ou genérica: 'esse é um problema muito sério na sociedade'",
+        "Usar raciocínios circulares: 'a violência é ruim porque causa problemas'",
+        "Misturar causas e consequências sem organização clara",
+        "Basear a argumentação apenas em senso comum, sem evidências",
+        "Ser excessivamente subjetivo: 'todo mundo sabe que...', 'é óbvio que...'",
+        "Introdução ou conclusão muito longa em detrimento do desenvolvimento"
+      ],
+      "estrutura_ideal_argumentativa": {
+        "introducao": {
+          "elementos": ["Contextualização (repertório ou dado)", "Problema central", "Tese (posicionamento do autor)"],
+          "tamanho_ideal": "3-5 linhas",
+          "exemplo": "A contextualização (dado ou obra) → apresentação do problema → tese (ex: 'esse cenário é resultado de X e Y')."
+        },
+        "desenvolvimento_1": {
+          "elementos": ["Causa/argumento 1", "Desenvolvimento com evidências", "Análise crítica"],
+          "tamanho_ideal": "6-8 linhas"
+        },
+        "desenvolvimento_2": {
+          "elementos": ["Causa/argumento 2 (diferente do 1)", "Desenvolvimento com evidências", "Análise crítica"],
+          "tamanho_ideal": "6-8 linhas"
+        },
+        "conclusao": {
+          "elementos": ["Retomada da tese (sem copiar)", "Proposta de intervenção detalhada (C5)", "Fechamento"],
+          "tamanho_ideal": "5-7 linhas"
+        }
+      }
+    },
+    {
+      "id": "C4",
+      "nome": "Competência 4",
+      "titulo": "Conhecimento dos mecanismos linguísticos necessários para a construção da argumentação",
+      "descricao_oficial": "Demonstrar conhecimento dos mecanismos linguísticos necessários para a construção da argumentação.",
+      "peso": 200,
+      "descricao_detalhada": "Avalia o uso de recursos de coesão textual: conectivos (conjunções, preposições, advérbios), pronomes anafóricos, sinônimos e hiperônimos para retomada de referentes, e a progressão temática ao longo do texto. A coesão garante que o texto seja fluido e que as partes se articulem logicamente.",
+      "niveis_pontuacao": {
+        "200": "Uso excelente de recursos coesivos. Fluidez e progressão impecáveis. Repertório diversificado de conectivos.",
+        "160": "Bom uso de recursos coesivos com progressão adequada.",
+        "120": "Uso regular de recursos coesivos. Alguns problemas de progressão ou referenciação.",
+        "80": "Uso insuficiente de recursos coesivos. Texto com rupturas e repetições.",
+        "40": "Uso precário de recursos coesivos. Texto fragmentado.",
+        "0": "Texto sem recursos coesivos identificáveis."
+      },
+      "o_que_fazer": [
+        "Variar os conectivos ao longo do texto, sem repetir os mesmos",
+        "Usar conectivos de relação adequada ao que se quer dizer (adição, contraste, causa, consequência, concessão)",
+        "Retomar referentes com pronomes, sinônimos ou hiperônimos (ex: 'o problema → essa questão → tal fenômeno')",
+        "Garantir que cada parágrafo 'dialogue' com o anterior (progressão temática)",
+        "Usar o início dos parágrafos para marcar a transição de um argumento para outro",
+        "Variar as formas de começar os parágrafos (não iniciar todos com 'Ademais' ou 'Além disso')",
+        "Usar recursos de ênfase e reformulação: 'em outras palavras', 'ou seja', 'isto é'",
+        "Garantir que a conclusão retome a tese com linguagem diferente da introdução"
+      ],
+      "o_que_evitar": [
+        "Começar todos os parágrafos com o mesmo conectivo ('Além disso', 'Além disso', 'Além disso')",
+        "Usar conectivos inadequados ao sentido (ex: usar 'portanto' sem que haja conclusão lógica)",
+        "Repetir a mesma palavra em frases consecutivas (ex: 'o problema é um problema que...)'",
+        "Usar pronomes sem referente claro (ambiguidade): 'ele disse que ele...'",
+        "Não fazer transição entre os parágrafos (texto em blocos desconexos)",
+        "Usar apenas conectivos simples ('e', 'mas', 'porque')",
+        "Esquecer de retomar a tese na conclusão",
+        "Usar 'etc.' ou reticências como recurso de coesão"
+      ],
+      "conectivos_por_relacao": {
+        "adicao": ["além disso", "ademais", "outrossim", "ainda", "também", "não apenas... mas também", "somado a isso", "paralelamente"],
+        "contraste": ["entretanto", "contudo", "todavia", "porém", "no entanto", "apesar disso", "embora", "conquanto", "ainda que"],
+        "causa": ["porque", "pois", "uma vez que", "já que", "visto que", "em virtude de", "por conta de", "tendo em vista que"],
+        "consequencia": ["portanto", "logo", "assim", "dessa forma", "por isso", "consequentemente", "de modo que", "de sorte que"],
+        "concessao": ["embora", "ainda que", "mesmo que", "apesar de (que)", "conquanto", "por mais que"],
+        "explicacao": ["ou seja", "isto é", "a saber", "em outras palavras", "vale dizer", "quer dizer"],
+        "exemplificacao": ["por exemplo", "como", "tal como", "a exemplo de", "como ilustração", "conforme"],
+        "inclusao_temporal": ["inicialmente", "primeiramente", "em primeira análise", "em primeiro lugar", "posteriormente", "em seguida", "por fim", "finalmente"],
+        "condicao": ["se", "caso", "desde que", "contanto que", "a menos que", "salvo se"]
+      },
+      "recursos_retomada_referencial": {
+        "sinonimia": "Usar sinônimos para retomar o mesmo referente sem repetição.",
+        "pronominal": "Usar pronomes demonstrativos e pessoais para retomar referentes já mencionados.",
+        "hiperonimia": "Usar termos mais abrangentes para retomar referentes específicos.",
+        "exemplos": [
+          "Tema: 'racismo' → pode ser retomado como 'esse preconceito', 'tal discriminação', 'esse fenômeno social', 'essa realidade'",
+          "Tema: 'mulheres' → 'esse grupo', 'essas trabalhadoras', 'o sexo feminino', 'elas'",
+          "Tema: 'surdos' → 'essa comunidade', 'esses estudantes', 'esse grupo', 'os deficientes auditivos'"
+        ]
+      }
+    },
+    {
+      "id": "C5",
+      "nome": "Competência 5",
+      "titulo": "Elaboração de proposta de intervenção",
+      "descricao_oficial": "Elaborar proposta de intervenção para o problema abordado, respeitando os direitos humanos.",
+      "peso": 200,
+      "descricao_detalhada": "Avalia se o candidato propõe, na conclusão, uma solução viável, detalhada e respeitosa aos direitos humanos para o problema discutido no texto. A proposta deve conter obrigatoriamente cinco elementos: agente, ação, meio/modo, efeito e detalhamento.",
+      "niveis_pontuacao": {
+        "200": "Proposta bem articulada e relacionada à discussão. Contém todos os 5 elementos (agente, ação, meio/modo, efeito e detalhamento). Respeita os direitos humanos.",
+        "160": "Proposta relacionada ao tema com todos os elementos presentes, mas com pequenos problemas de articulação.",
+        "120": "Proposta vaga ou com elementos incompletos. Articulação mediana com o texto.",
+        "80": "Proposta incompleta (faltam elementos essenciais). Pouco relacionada ao tema.",
+        "40": "Proposta muito vaga, sem detalhamento, apenas paráfrase da proposta dos textos motivadores.",
+        "0": "Sem proposta de intervenção ou proposta que fere os direitos humanos."
+      },
+      "os_5_elementos_obrigatorios": {
+        "agente": {
+          "definicao": "Quem vai executar a ação proposta. Deve ser uma entidade ou instituição específica.",
+          "exemplos": ["Governo Federal", "Ministério da Educação", "Ministério da Saúde", "Câmara dos Deputados", "prefeituras municipais", "Secretarias Estaduais de Educação", "Funai", "ANPD", "Tribunal de Justiça", "organizações da sociedade civil", "mídia/veículos de comunicação", "empresas do setor privado"],
+          "evitar": ["a sociedade", "as pessoas", "todos nós", "o Brasil" — são termos vagos demais"]
+        },
+        "acao": {
+          "definicao": "O que o agente vai fazer. Deve ser uma ação concreta e específica.",
+          "exemplos": ["criar uma política pública de...", "ampliar a rede de...", "implementar campanhas de conscientização...", "inserir nos currículos...", "aprovar legislação que...", "realizar mutirões de...", "contratar e treinar..."],
+          "evitar": ["'resolver o problema'", "'combater o mal'", "'mudar a mentalidade'" — ações vagas]
+        },
+        "meio_modo": {
+          "definicao": "Como a ação será realizada. O mecanismo ou instrumento da intervenção.",
+          "exemplos": ["por meio de editais de fomento", "via cursos de capacitação", "mediante campanhas nas redes sociais", "através de programas de formação continuada", "por intermédio de parcerias com ONGs", "com recursos do Fundo Nacional da Educação"],
+          "evitar": ["de forma eficaz", "adequadamente", "com eficiência" — são advérbios vazios"]
+        },
+        "efeito": {
+          "definicao": "Para que serve a ação. Qual o resultado esperado da proposta.",
+          "exemplos": ["a fim de garantir o acesso de todos ao...", "visando combater a desigualdade...", "com o objetivo de assegurar o direito à...", "para que a população possa...", "garantindo que os mais vulneráveis..."],
+          "evitar": ["para melhorar", "para resolver", "para ajudar" — são efeitos genéricos]
+        },
+        "detalhamento": {
+          "definicao": "Uma informação adicional que aprofunda qualquer um dos outros 4 elementos. É o que transforma uma proposta boa em excelente.",
+          "exemplos": ["focando nas regiões de maior vulnerabilidade social", "priorizando as comunidades ribeirinhas do Norte e Nordeste", "em parceria com universidades federais", "com prazo de 2 anos para implementação", "garantindo acessibilidade em Libras", "com fiscalização anual e prestação de contas"],
+          "dica": "O detalhamento pode aparecer junto a qualquer elemento. É o elemento que diferencia a proposta 200 da proposta 160."
+        }
+      },
+      "o_que_fazer": [
+        "Elaborar a proposta como parágrafo de conclusão (não adicionar parágrafos extras)",
+        "Articular a proposta com os argumentos desenvolvidos no texto",
+        "Propor ações que solucionem as CAUSAS identificadas nos desenvolvimentos",
+        "Apresentar 2 ações complementares quando o texto tiver 2 causas (uma para cada)",
+        "Usar agentes diferentes para cada ação (ex: MEC + Ministério da Saúde)",
+        "Garantir que a proposta seja realista e juridicamente possível",
+        "Verificar que todos os 5 elementos estão presentes antes de finalizar",
+        "Proposta deve ser respectiva com os direitos humanos (não pode sugerir punição, violência, restrição de direitos)"
+      ],
+      "o_que_evitar": [
+        "Propostas que ferem direitos humanos: pena de morte, tortura, prisão perpétua, deportação",
+        "Propostas exclusivamente comportamentais: 'as pessoas devem mudar de mentalidade'",
+        "Propostas que dependem apenas da 'boa vontade': 'basta que as pessoas queiram'",
+        "Iniciar o parágrafo de conclusão sem proposta",
+        "Copiar a proposta dos textos motivadores sem acrescentar nada",
+        "Proposta desconectada dos argumentos apresentados no texto",
+        "Proposta vaga sem agente ou sem ação específica",
+        "Usar 'etc.' na proposta de intervenção"
+      ],
+      "exemplos_propostas_modelo": [
+        {
+          "tema": "Violência contra a mulher",
+          "proposta_basica": "O governo deve criar políticas para combater a violência.",
+          "proposta_nota_200": "O Ministério da Mulher, da Família e dos Direitos Humanos [AGENTE] deve ampliar a rede de Centros de Referência de Atendimento à Mulher (CRAMs) [AÇÃO] por meio de financiamento federal específico vinculado ao Plano Nacional de Políticas para as Mulheres [MEIO/MODO], priorizando os municípios do interior e as periferias metropolitanas com maior índice de denúncias de violência doméstica [DETALHAMENTO], a fim de garantir acolhimento, assistência jurídica e psicológica às vítimas [EFEITO]."
+        },
+        {
+          "tema": "Estigma das doenças mentais",
+          "proposta_basica": "A sociedade deve combater o preconceito com a saúde mental.",
+          "proposta_nota_200": "O Ministério da Saúde [AGENTE] deve elaborar, em parceria com os conselhos municipais de saúde, uma campanha nacional de conscientização sobre transtornos mentais [AÇÃO], a ser veiculada em redes sociais, rádios comunitárias e nas próprias unidades do SUS [MEIO/MODO], visando desconstruir o estigma e incentivar a busca por tratamento sem vergonha ou medo [EFEITO]. Em paralelo, a Câmara dos Deputados [AGENTE 2] deve votar a ampliação do financiamento dos Centros de Atenção Psicossocial (CAPs) [AÇÃO 2], priorizando regiões com maior vulnerabilidade social [DETALHAMENTO]."
+        },
+        {
+          "tema": "Democratização do cinema",
+          "proposta_basica": "O Ministério da Cultura deve criar mais cinemas.",
+          "proposta_nota_200": "O Ministério da Cultura [AGENTE], em parceria com as prefeituras municipais [DETALHAMENTO], deve fomentar a criação de projetos de cinema itinerante nas periferias urbanas e municípios de menor porte [AÇÃO], por meio de editais específicos do Fundo Setorial do Audiovisual [MEIO/MODO], garantindo que populações historicamente excluídas tenham acesso ao cinema como bem cultural e educativo [EFEITO]."
+        }
+      ]
+    }
+  ],
+  "erros_que_zeram_a_redacao": [
+    "Texto em branco (nota 0 em todas as competências)",
+    "Texto com menos de 7 linhas (considerado insuficiente para avaliação)",
+    "Fuga total ao tema proposto",
+    "Texto que não seja dissertativo-argumentativo (narrativo, poético, carta, etc.)",
+    "Texto que desrespeite os direitos humanos (proposta ou argumentação)",
+    "Cópia integral dos textos motivadores sem produção própria",
+    "Texto incompreensível devido a desvios gramaticais extremos"
+  ],
+  "criterios_nota_1000": [
+    "Zero desvios gramaticais ou ortográficos significativos",
+    "Domínio completo do tema sem tangenciamento",
+    "Repertório sociocultural altamente pertinente, diversificado e produtivo (conectado ao argumento)",
+    "Autoria intelectual evidente: análise crítica, não apenas descrição",
+    "Uso variado e correto de conectivos e recursos coesivos",
+    "Progressão temática impecável entre os parágrafos",
+    "Proposta de intervenção com todos os 5 elementos, detalhada e articulada ao texto",
+    "Proposta que respeite e promova os direitos humanos",
+    "Originalidade na escolha do repertório ou no desenvolvimento dos argumentos"
+  ]
+}

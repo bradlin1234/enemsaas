@@ -1,0 +1,10 @@
+node_modules
+.next
+.git
+*.md
+*.mjs
+!next.config.ts
+deploy.mjs
+diagnostico-vps.mjs
+add-mais-temas.mjs
+DEPLOY.bat

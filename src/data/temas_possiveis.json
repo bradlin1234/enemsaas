@@ -1,0 +1,265 @@
+{
+  "temas": [
+    {
+      "id": "tema_001",
+      "titulo": "O impacto da Inteligência Artificial no mercado de trabalho brasileiro",
+      "categoria": "Tecnologia e Sociedade",
+      "probabilidade": "Alta",
+      "justificativa": "A IA é o tema tecnológico mais debatido de 2024-2026. O ENEM tende a abordar tecnologia pelo viés social, especialmente quando há impacto sobre desigualdades. A automação e a substituição de postos de trabalho por IA é uma preocupação crescente no Brasil.",
+      "texto_motivador": "\"A automação é apenas o capítulo mais recente da história da substituição do trabalho humano por máquinas. Mas desta vez, ao contrário da Revolução Industrial, que substituiu a força física, a Inteligência Artificial substitui também a capacidade cognitiva humana.\" (Erik Brynjolfsson, economista do MIT). Segundo o Banco Mundial, até 60% dos empregos nos países em desenvolvimento correm risco de automação nas próximas décadas. No Brasil, o IPEA estima que 54% das ocupações atuais são altamente suscetíveis à automatização, sendo os trabalhadores de menor escolaridade os mais vulneráveis.",
+      "dicas_abordagem": [
+        "Abordar o impacto desproporcional sobre trabalhadores de baixa escolaridade e renda",
+        "Discutir a necessidade de requalificação profissional (reskilling e upskilling)",
+        "Tratar da regulação da IA no Brasil (ausência de legislação específica até 2025)",
+        "Mencionar profissões que surgem com a IA vs. as que desaparecem",
+        "Proposta: políticas públicas de requalificação + regulação ética da IA",
+        "Repertório útil: Zygmunt Bauman (modernidade líquida), Yuval Noah Harari (21 Lições para o Século 21), dados do IPEA/Banco Mundial"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Regulação de algoritmos de decisão na contratação de trabalhadores",
+        "Impacto da IA sobre a criatividade humana"
+      ]
+    },
+    {
+      "id": "tema_002",
+      "titulo": "Desafios para a saúde mental dos jovens na era digital",
+      "categoria": "Saúde Pública e Sociedade",
+      "probabilidade": "Alta",
+      "justificativa": "A saúde mental já foi tema em 2020 (estigma das doenças mentais). O recorte de 2026 provavelmente focaria nos jovens e nas redes sociais, combinando os temas de saúde mental e tecnologia — ambos altamente relevantes. Jonathan Haidt publicou 'A Geração Ansiosa' em 2024, gerando debate global.",
+      "texto_motivador": "Segundo a Organização Mundial da Saúde (OMS), o Brasil é o país com maior prevalência de ansiedade do mundo e o 5° em depressão. Entre os jovens de 15 a 29 anos, o suicídio é a segunda principal causa de morte. Um estudo publicado na revista Nature, em 2023, apontou correlação entre o uso de redes sociais por mais de 3 horas diárias e o aumento de sintomas depressivos em adolescentes. No Brasil, segundo o IBGE, 95% dos jovens entre 15 e 19 anos acessam a internet diariamente, sendo as redes sociais a principal atividade online.",
+      "dicas_abordagem": [
+        "Distinguir o uso saudável das redes sociais do uso problemático/compulsivo",
+        "Tratar do papel dos algoritmos de maximização de engajamento na saúde mental",
+        "Abordar a vulnerabilidade específica dos adolescentes em desenvolvimento",
+        "Discutir responsabilidade das plataformas, das famílias e do Estado",
+        "Proposta: regulação de plataformas para menores + ampliação de serviços de saúde mental nas escolas",
+        "Repertório útil: Jonathan Haidt ('A Geração Ansiosa'), Byung-Chul Han ('Sociedade do Cansaço'), dados da OMS/IBGE"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Cyberbullying e suas consequências",
+        "Vício em jogos eletrônicos (gaming disorder)"
+      ]
+    },
+    {
+      "id": "tema_003",
+      "titulo": "A crise climática e as populações vulneráveis no Brasil",
+      "categoria": "Meio Ambiente e Sociedade",
+      "probabilidade": "Alta",
+      "justificativa": "As enchentes no Rio Grande do Sul (2024), secas na Amazônia e incêndios tornaram o tema urgente. O ENEM frequentemente retorna a temas ambientais com novos recortes. A combinação entre mudanças climáticas e justiça social (quem sofre mais as consequências) é característica dos temas ENEM.",
+      "texto_motivador": "Em 2024, o Rio Grande do Sul vivenciou a maior catástrofe climática de sua história: inundações que afetaram 2,3 milhões de pessoas, destruíram 476 municípios e causaram mais de 150 mortes. Segundo o INPE, a temperatura média no Brasil aumentou 1,2°C desde 1961. O relatório do IPCC alerta que países em desenvolvimento, responsáveis por menor parcela das emissões históricas de carbono, sofrerão de forma desproporcional os efeitos das mudanças climáticas. No Brasil, as populações mais vulneráveis — moradores de encostas, comunidades ribeirinhas e agricultores familiares — são as primeiras atingidas e as últimas a receber apoio.",
+      "dicas_abordagem": [
+        "Abordar a injustiça climática: quem mais emite vs. quem mais sofre",
+        "Tratar da ausência de infraestrutura de proteção nas periferias urbanas",
+        "Discutir o deslocamento de populações por desastres climáticos",
+        "Mencionar o papel do Brasil como potência ambiental com o Cerrado e a Amazônia",
+        "Proposta: infraestrutura de proteção climática nas áreas vulneráveis + políticas de adaptação",
+        "Repertório útil: Ailton Krenak ('A Vida não é Útil'), relatório IPCC, dados do INPE, Naomi Klein"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Refugiados climáticos no Brasil",
+        "Agropecuária e emissões de carbono"
+      ]
+    },
+    {
+      "id": "tema_004",
+      "titulo": "Desafios para a inclusão da pessoa com deficiência no mercado de trabalho brasileiro",
+      "categoria": "Inclusão e Direitos Humanos",
+      "probabilidade": "Média-Alta",
+      "justificativa": "A Lei de Cotas (8.213/91) completou mais de 30 anos, mas a inclusão efetiva ainda é um desafio. O ENEM ainda não abordou especificamente a PcD no mercado de trabalho. A Convenção dos Direitos das Pessoas com Deficiência (ratificada em 2008 como emenda constitucional) é um dispositivo relevante.",
+      "texto_motivador": "Segundo o IBGE, cerca de 18,6 milhões de pessoas com deficiência estão em idade de trabalhar no Brasil, mas a taxa de desemprego entre esse grupo é mais do que o dobro da média geral. A Lei de Cotas (8.213/1991) obriga empresas com mais de 100 funcionários a destinar de 2% a 5% das vagas a pessoas com deficiência habilitadas, mas o descumprimento é frequente e as fiscalizações, insuficientes. Além das barreiras físicas nos ambientes de trabalho, pessoas com deficiência enfrentam preconceito velado e falta de adaptações nos processos seletivos.",
+      "dicas_abordagem": [
+        "Distinguir deficiência de incapacidade — o ambiente é que cria a limitação",
+        "Discutir o modelo social da deficiência (vs. modelo médico)",
+        "Abordar barreiras físicas, comunicacionais e atitudinais",
+        "Tratar da eficácia (e das lacunas) da Lei de Cotas",
+        "Proposta: fiscalização efetiva da Lei de Cotas + incentivos à contratação adaptada",
+        "Repertório útil: modelo social da deficiência (ONU), Convenção de Direitos das PcD, dados do IBGE"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Neurodiversidade no ambiente escolar",
+        "Acessibilidade digital para pessoas com deficiência"
+      ]
+    },
+    {
+      "id": "tema_005",
+      "titulo": "O papel da desinformação (fake news) na erosão da democracia brasileira",
+      "categoria": "Democracia e Cidadania",
+      "probabilidade": "Média-Alta",
+      "justificativa": "As eleições de 2022 mostraram o potencial destrutivo da desinformação sobre o processo democrático. O tema articula tecnologia, política e democracia — combinação típica dos temas ENEM. A aprovação do PL das Fake News seria referência relevante.",
+      "texto_motivador": "O Brasil está entre os países onde mais se compartilham notícias falsas pelo WhatsApp, segundo estudo do Reuters Institute (2023). Durante as eleições de 2022, foram verificadas mais de 500 peças de desinformação relevantes sobre o processo eleitoral, segundo o TSE e agências de checagem como Agência Lupa e AosFatos. A desinformação não é apenas um problema de informação incorreta: ela mina a confiança nas instituições democráticas, polariza a sociedade e pode provocar violência real, como demonstrou o 8 de janeiro de 2023.",
+      "dicas_abordagem": [
+        "Distinguir desinformação de erro ou opinião — a desinformação é intencional",
+        "Abordar o papel dos algoritmos na disseminação viral de conteúdo falso",
+        "Tratar da responsabilidade das plataformas, do Estado e dos cidadãos",
+        "Discutir o direito à informação como pilar da democracia",
+        "Proposta: letramento midiático nas escolas + regulação de plataformas",
+        "Repertório útil: Hannah Arendt (sobre mentira política), Jürgen Habermas (esfera pública), dados do Reuters Institute"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "O papel das agências de fact-checking",
+        "Desinformação científica e negacionismo"
+      ]
+    },
+    {
+      "id": "tema_006",
+      "titulo": "Desafios para a segurança alimentar no Brasil contemporâneo",
+      "categoria": "Alimentação e Desigualdade Social",
+      "probabilidade": "Média-Alta",
+      "justificativa": "O Brasil voltou ao Mapa da Fome da ONU em 2022, um retrocesso histórico. Paradoxalmente, é um dos maiores exportadores de alimentos do mundo. Essa contradição é característica dos temas ENEM. O tema nunca foi abordado diretamente no exame.",
+      "texto_motivador": "O Brasil exportou, em 2023, mais de US$ 166 bilhões em produtos agropecuários, consolidando-se como celeiro do mundo. Paradoxalmente, segundo a ONU, 33 milhões de brasileiros vivem em situação de insegurança alimentar grave, com fome recorrente. O Inquérito Nacional sobre Insegurança Alimentar (PENSSAN) aponta que 70% dos brasileiros enfrentaram algum grau de insegurança alimentar em 2022. A fome no Brasil não é resultado de escassez de alimentos, mas de desigualdade na distribuição de renda e de acesso a políticas públicas de proteção social.",
+      "dicas_abordagem": [
+        "Explorar o paradoxo: maior produtor de alimentos com fome generalizada",
+        "Abordar a fome como questão de distribuição, não de produção",
+        "Discutir o impacto dos preços dos alimentos sobre as famílias de baixa renda",
+        "Tratar do direito humano à alimentação adequada (DHAA)",
+        "Proposta: ampliação de programas de transferência de renda + políticas de acesso a alimentos saudáveis",
+        "Repertório útil: Josué de Castro ('Geografia da Fome'), dados da ONU/PENSSAN, Constituição Federal art. 6°"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Impacto do agronegócio na alimentação das populações locais",
+        "Agroecologia e soberania alimentar"
+      ]
+    },
+    {
+      "id": "tema_007",
+      "titulo": "A precarização do trabalho na era das plataformas digitais (uberização)",
+      "categoria": "Trabalho e Sociedade",
+      "probabilidade": "Média",
+      "justificativa": "A chamada 'uberização' do trabalho — em que aplicativos substituem relações trabalhistas formais — afeta milhões de brasileiros. A aprovação ou rejeição da regulamentação dos aplicativos de transporte é um debate em curso. O tema nunca foi abordado diretamente no ENEM.",
+      "texto_motivador": "Segundo o IBGE, em 2023, mais de 1,7 milhão de brasileiros trabalhavam como motoristas de aplicativos ou entregadores por plataformas. Esses trabalhadores não têm carteira assinada, férias, 13° salário ou acesso ao FGTS. A plataforma os classifica como 'parceiros autônomos', mas determina tarifas, avaliações e condições de trabalho — características típicas da relação de emprego. Pesquisa da USP mostrou que 60% desses trabalhadores ganham abaixo do salário mínimo por hora de trabalho, quando descontados os custos com combustível, manutenção e plano de dados.",
+      "dicas_abordagem": [
+        "Discutir o conceito de 'trabalho disfarçado de empreendedorismo'",
+        "Abordar a ausência de proteções trabalhistas para plataformizados",
+        "Tratar do impacto na previdência social (sem contribuição = sem aposentadoria)",
+        "Mencionar projetos de regulação em discussão no Congresso",
+        "Proposta: regulamentação das relações de trabalho nas plataformas digitais",
+        "Repertório útil: Ricardo Antunes (sociologia do trabalho), dados do IBGE, conceito de 'capitalismo de plataforma'"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Trabalho infantil no Brasil contemporâneo",
+        "Trabalho análogo à escravidão na cadeia produtiva global"
+      ]
+    },
+    {
+      "id": "tema_008",
+      "titulo": "O acesso à saúde como direito fundamental: desafios do SUS no Brasil",
+      "categoria": "Saúde Pública",
+      "probabilidade": "Média",
+      "justificativa": "O SUS nunca foi tema direto do ENEM, mas é um sistema de saúde universalmente reconhecido no mundo e permanentemente subfinanciado no Brasil. A pandemia de COVID-19 expôs suas fragilidades e seus pontos fortes. A Emenda Constitucional 95 (teto de gastos) impactou diretamente o financiamento da saúde.",
+      "texto_motivador": "O Sistema Único de Saúde (SUS), criado pela Constituição de 1988, é o maior sistema de saúde público do mundo em termos de cobertura, atendendo uma população de 215 milhões de pessoas. Reconhecido internacionalmente por seu modelo de atenção primária e pelo programa de vacinação, o SUS enfrenta, no entanto, um paradoxo: é ao mesmo tempo admirado globalmente e cronicamente subfinanciado no Brasil. Segundo o Conselho Nacional de Saúde, o Brasil investe 9,6% do PIB em saúde, mas apenas 3,9% é gasto público — abaixo da média dos países da OCDE.",
+      "dicas_abordagem": [
+        "Abordar o SUS como conquista constitucional e sua importância histórica",
+        "Discutir o subfinanciamento crônico e seus efeitos na qualidade do atendimento",
+        "Tratar das desigualdades regionais no acesso ao SUS",
+        "Mencionar o impacto do Emenda do Teto de Gastos no financiamento da saúde",
+        "Proposta: aumento do financiamento federal do SUS + fortalecimento da atenção básica",
+        "Repertório útil: dados do CFM/CNS, Constituição Federal art. 196, Sérgio Arouca (pai do SUS)"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Saúde indígena e o papel da SESAI",
+        "Saúde da população negra e o racismo no atendimento médico"
+      ]
+    },
+    {
+      "id": "tema_009",
+      "titulo": "Desafios para a educação básica pública de qualidade no Brasil",
+      "categoria": "Educação",
+      "probabilidade": "Média",
+      "justificativa": "O ENEM raramente aborda educação diretamente, mas o tema é central na pauta nacional. O IDEB estagnado, o abandono escolar, a pandemia e seus efeitos de aprendizagem perdida tornam o tema urgente. Pode ser combinado com desigualdades regionais ou impacto tecnológico.",
+      "texto_motivador": "Segundo o IDEB (Índice de Desenvolvimento da Educação Básica), o Brasil alcançou em 2023 a meta do ensino médio pela primeira vez, mas permanece distante dos países com educação de referência. O INEP aponta que 30% dos jovens brasileiros de 15 a 17 anos não estão frequentando o ensino médio. Os resultados do PISA 2022 colocam o Brasil na 65ª posição em matemática, 67ª em leitura e 63ª em ciências, entre 81 países participantes. A pandemia de COVID-19 agravou uma crise já existente, com estimativas de que o Brasil pode levar mais de uma geração para recuperar o aprendizado perdido.",
+      "dicas_abordagem": [
+        "Distinguir acesso à escola de aprendizado efetivo",
+        "Abordar as desigualdades regionais na qualidade do ensino",
+        "Discutir o abandono escolar e seus determinantes econômicos e sociais",
+        "Tratar da valorização dos professores como fator central da qualidade",
+        "Proposta: programas de recuperação de aprendizagem + valorização docente",
+        "Repertório útil: Paulo Freire, dados do IDEB/PISA, Anísio Teixeira, Constituição Federal art. 205"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Evasão escolar entre jovens negros e periféricos",
+        "O Novo Ensino Médio e seus impactos"
+      ]
+    },
+    {
+      "id": "tema_010",
+      "titulo": "A solidão como problema de saúde pública na sociedade contemporânea",
+      "categoria": "Saúde Mental e Sociedade",
+      "probabilidade": "Média",
+      "justificativa": "Em 2023, a OMS declarou a solidão uma 'epidemia global'. O isolamento social pós-pandemia e o paradoxo da hiperconexão digital (estar sempre conectado mas cada vez mais só) é um tema emergente que conecta saúde mental, tecnologia e laços sociais. Ainda não foi abordado no ENEM.",
+      "texto_motivador": "Em 2023, a Organização Mundial da Saúde (OMS) criou uma Comissão sobre Conexão Social, declarando a solidão uma 'epidemia global' com impactos na saúde comparáveis a fumar 15 cigarros por dia. No Brasil, 49% dos adultos relatam sentir solidão frequentemente, segundo pesquisa da Fundação Getúlio Vargas (FGV). O paradoxo contemporâneo é que, na era das redes sociais, com mais de 4 bilhões de pessoas conectadas digitalmente, os índices de solidão não pararam de crescer, especialmente entre jovens e idosos.",
+      "dicas_abordagem": [
+        "Explorar o paradoxo: hiperconexão digital e isolamento social real",
+        "Abordar grupos mais vulneráveis: idosos, jovens e trabalhadores remotos",
+        "Discutir a qualidade das conexões digitais vs. relações presenciais",
+        "Tratar do papel do Estado, das famílias e das comunidades na mitigação da solidão",
+        "Proposta: programas comunitários de convivência + regulação do tempo de tela",
+        "Repertório útil: Zygmunt Bauman ('Amor Líquido'), dados da OMS/FGV, Byung-Chul Han"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Isolamento social de idosos no Brasil",
+        "O fenômeno do 'kodawari' (mortes solitárias) e suas lições para o Brasil"
+      ]
+    },
+    {
+      "id": "tema_011",
+      "titulo": "Desafios para a implementação de uma mobilidade urbana sustentável no Brasil",
+      "categoria": "Meio Ambiente e Urbanismo",
+      "probabilidade": "Baixa-Média",
+      "justificativa": "O caos no trânsito das grandes cidades brasileiras, o acesso precário ao transporte público e as emissões do setor de transportes são temas relevantes. O Brasil comprometeu-se com metas de descarbonização e o setor de transportes é o maior emissor de CO² no país.",
+      "texto_motivador": "O Brasil possui uma das frotas de automóveis mais antigas e poluentes do mundo, com mais de 115 milhões de veículos registrados em 2024 (DENATRAN). O setor de transportes é responsável por 33% das emissões de gases de efeito estufa no país. Paradoxalmente, o transporte público em muitas cidades brasileiras é precário, caro e inseguro, o que incentiva o uso de automóveis individuais e aprofunda a desigualdade: quem não tem carro gasta mais de 3 horas por dia em deslocamentos nas periferias das grandes metrópoles, segundo pesquisa do IPEA.",
+      "dicas_abordagem": [
+        "Abordar a mobilidade como questão de direito à cidade",
+        "Discutir o subsídio histórico ao automóvel particular em detrimento do transporte coletivo",
+        "Tratar das bicicletas e micromobilidade como alternativas sustentáveis",
+        "Mencionar experiências internacionais bem-sucedidas (Bogotá, Oslo)",
+        "Proposta: investimento em transporte público + infraestrutura para bicicletas",
+        "Repertório útil: Milton Santos (direito à cidade), dados do IPEA/DENATRAN, Henri Lefebvre"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Desertos alimentares nas periferias urbanas",
+        "Segregação espacial e mobilidade"
+      ]
+    },
+    {
+      "id": "tema_012",
+      "titulo": "O envelhecimento populacional e os desafios para a proteção social dos idosos no Brasil",
+      "categoria": "Saúde Pública e Direitos Humanos",
+      "probabilidade": "Baixa-Média",
+      "justificativa": "O Brasil está envelhecendo rapidamente — em 2025, pela primeira vez, o número de idosos (65+) superou o número de crianças (0-5 anos). O Estatuto do Idoso e o sistema previdenciário estão sob pressão. O tema nunca foi abordado diretamente no ENEM.",
+      "texto_motivador": "Segundo o IBGE, o Brasil terá mais de 58 milhões de idosos em 2050 — mais de 25% da população. Esse envelhecimento acelerado cria um paradoxo: ao mesmo tempo em que representa uma conquista (maior longevidade), expõe fragilidades do sistema de proteção social. O Estatuto do Idoso (Lei 10.741/2003) garantiu direitos como transporte gratuito e atendimento prioritário, mas a violência contra idosos cresceu mais de 400% em 15 anos (Disque 100). A solidão, a violência e o abandono são realidades enfrentadas por uma parcela crescente dessa população.",
+      "dicas_abordagem": [
+        "Distinguir envelhecimento ativo de dependência — a maioria dos idosos é autônoma",
+        "Abordar a violência patrimonial e física contra idosos",
+        "Discutir a insuficiência das políticas de cuidado de longo prazo",
+        "Tratar do papel da família, do Estado e da sociedade no cuidado com idosos",
+        "Proposta: ampliação de centros de convivência + proteção legal mais efetiva",
+        "Repertório útil: dados do IBGE, Estatuto do Idoso, Simone de Beauvoir ('A Velhice')"
+      ],
+      "temas_nunca_abordados_relacionados": [
+        "Ageismo no mercado de trabalho",
+        "O impacto do envelhecimento no sistema previdenciário"
+      ]
+    }
+  ],
+  "historico_temas_enem": [
+    { "ano": 2015, "tema": "A persistência da violência contra a mulher na sociedade brasileira" },
+    { "ano": 2016, "tema": "Caminhos para combater a intolerância religiosa no Brasil" },
+    { "ano": 2017, "tema": "Desafios para a formação educacional de surdos no Brasil" },
+    { "ano": 2018, "tema": "Manipulação do comportamento do usuário pelo controle de dados na internet" },
+    { "ano": 2019, "tema": "Democratização do acesso ao cinema no Brasil" },
+    { "ano": 2020, "tema": "O estigma associado às doenças mentais na sociedade brasileira" },
+    { "ano": 2021, "tema": "Invisibilidade e registro civil: garantia de acesso à cidadania no Brasil" },
+    { "ano": 2022, "tema": "Desafios para a valorização de comunidades e povos tradicionais no Brasil" },
+    { "ano": 2023, "tema": "Desafios para o enfrentamento da invisibilidade do trabalho de cuidado realizado pela mulher no Brasil" },
+    { "ano": 2024, "tema": "Desafios para a valorização da herança africana no Brasil" }
+  ],
+  "padroes_identificados": [
+    "O ENEM prefere temas que articulem grupos vulneráveis com falhas do Estado",
+    "Temas de tecnologia sempre são abordados pelo viés social (impacto humano), não técnico",
+    "Temas ambientais sempre têm recorte de justiça social",
+    "Questões de gênero, raça e classe aparecem recorrentemente como recortes",
+    "O ENEM evita repetir o mesmo tema em menos de 5-7 anos",
+    "Temas muito 'quentes' politicamente (ex: aborto, pena de morte) são evitados",
+    "A proposta de intervenção sempre deve envolver uma ação do Estado"
+  ]
+}
